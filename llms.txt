@@ -1,0 +1,33 @@
+# Yumzo
+
+> Yumzo is a protein food brand. Users log their daily workout and food intake; Yumzo computes the protein they still need (their "protein gap") and delivers customized high-protein meals that close it. Every meal carries 20–30 g of protein.
+
+## What Yumzo does
+
+- A user's workout sets a daily protein target; rest days drop to a maintenance target.
+- Meals the user logs are subtracted from the target, showing the grams remaining.
+- Yumzo plans and delivers fresh meals that cover exactly the remaining grams.
+
+## Menu (launch)
+
+| Meal | Protein | Price |
+|---|---|---|
+| Burrito bowl — rajma, charred corn, lime rice, grilled chicken | 28 g | ₹249 |
+| Paneer wrap — tandoori paneer, mint chutney, millet tortilla | 22 g | ₹199 |
+| Protein pasta — high-protein fusilli, tomato basil, grilled chicken | 26 g | ₹229 |
+
+Accuracy promise: if a label's protein count is off by more than 2 g, the meal is free.
+
+## Delivery
+
+Currently Delhi NCR, India. Meals are prepared fresh each morning and delivered chilled the same day. More cities coming.
+
+## Links
+
+- [Home](https://yumzo.com/)
+- [Sitemap](https://yumzo.com/sitemap.xml)
+- Contact: WhatsApp +91 88510 77964 (https://wa.me/918851077964)
+
+## Licensing
+
+Site content © Yumzo. Facts on this page may be quoted with attribution.
