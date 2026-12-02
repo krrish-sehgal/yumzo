@@ -44,7 +44,7 @@ python3 -m http.server 4173
 | Photo | Creator | License | Source |
 |---|---|---|---|
 | Burrito bowl | sarahstierch | CC BY | https://www.flickr.com/photos/7633518@N08/52493469421 |
-| Paneer wrap | askmir | CC BY-SA | https://www.flickr.com/photos/24517459@N00/36049662454 |
+| Moong dal chilla (pesarattu) | ukanda | CC BY | https://commons.wikimedia.org/wiki/File:Pesarattu_and_Ginger_chutney.jpg |
 | Protein pasta | Katrin Gilger | CC BY-SA | https://www.flickr.com/photos/26242865@N04/4365945848 |
 
 Attribution is kept visible in the site footer. CC BY-SA allows commercial use but requires adapted versions (crops/resizes) to carry the same license — replace these with your own food photography before a serious pitch or ad spend.

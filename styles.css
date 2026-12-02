@@ -362,6 +362,16 @@ section h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 700; }
   flex: none;
   background: var(--line);
 }
+.menu-thumb-custom {
+  display: grid;
+  place-content: center;
+  border: 2px dashed var(--line);
+  background: transparent;
+  color: var(--ink-soft);
+}
+@media (hover: hover) and (pointer: fine) {
+  .menu-row:hover .menu-thumb-custom { border-color: var(--row-accent, var(--accent)); color: var(--row-accent, var(--accent)); }
+}
 
 /* hidden state only when JS is running — crawlers/no-JS see the full menu */
 .js .menu-row {

@@ -12,9 +12,10 @@
 
 | Meal | Protein | Price |
 |---|---|---|
-| Burrito bowl — rajma, charred corn, lime rice, grilled chicken | 28 g | ₹249 |
-| Paneer wrap — tandoori paneer, mint chutney, millet tortilla | 22 g | ₹199 |
+| Burrito bowl — rajma, charred corn, lime rice, grilled chicken | 32 g | ₹249 |
+| Moong dal chilla — fermented moong-batter pancakes, mint chutney, spiced paneer filling | 28 g | ₹199 |
 | Protein pasta — high-protein fusilli, tomato basil, grilled chicken | 26 g | ₹229 |
+| Customized meal — composed from the protein a user still needs that day | 20–30 g | priced per plan |
 
 Accuracy promise: if a label's protein count is off by more than 2 g, the meal is free.
 

@@ -26,8 +26,8 @@
   };
 
   const MEALS = [
-    { grams: 28, name: "burrito bowl" },
-    { grams: 22, name: "paneer wrap" },
+    { grams: 28, name: "moong dal chilla" },
+    { grams: 32, name: "burrito bowl" },
     { grams: 26, name: "protein pasta" },
   ];
 
